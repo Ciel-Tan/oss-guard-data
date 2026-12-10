@@ -1,8 +1,9 @@
 # oss-guard-data
 
-Public runtime indices for [oss-guard](https://github.com/Ciel-Tan/oss-guard): compressed AWS on-demand price maps and (later) container base-image digests. The product repo fetches artifacts from:
+Public runtime indices for [oss-guard](https://github.com/Ciel-Tan/oss-guard): compressed AWS on-demand price maps and container base-image chain ID digests. The product repo fetches artifacts from:
 
-`https://raw.githubusercontent.com/Ciel-Tan/oss-guard-data/main/aws-prices/`
+- `https://raw.githubusercontent.com/Ciel-Tan/oss-guard-data/main/aws-prices/`
+- `https://raw.githubusercontent.com/Ciel-Tan/oss-guard-data/main/base-images/index.json`
 
 ## AWS price index
 
@@ -43,6 +44,14 @@ node --max-old-space-size=512 scripts/build-aws-prices.mjs --region us-east-1
 ### Dev measurement (us-east-1, 2026-12-10)
 
 Single-region build on Apple Silicon (Node 22, 2026-12-10): **19.5s** wall time, peak RSS **~127 MB** (`time -l`), `us-east-1.json.gz` under 1 MB.
+
+## Base image chain ID index
+
+- **Source:** Official Docker Hub images listed in `config/base-images.json` (OS + runtime bases).
+- **Schedule:** GitHub Actions `base-images.yml` — daily 04:00 UTC and `workflow_dispatch`.
+- **Output:** `base-images/index.json` (`schemaVersion: 1`) with `topChainId`, digest history (`firstSeen` / `lastSeen`), and `linux/amd64` + `linux/arm64` rows.
+- **Build locally:** `node scripts/build-base-images.mjs` (optional `DOCKERHUB_USERNAME` / `DOCKERHUB_TOKEN` for higher rate limits).
+- **Dev measurement (2026-12-10):** full config refresh **~45s**, **32** index rows, partial writes preserved on HTTP 429.
 
 ## License
 

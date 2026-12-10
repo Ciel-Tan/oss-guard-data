@@ -9,6 +9,7 @@
   },
   "scripts": {
     "build:aws": "node scripts/build-aws-prices.mjs",
+    "build:base-images": "node scripts/build-base-images.mjs",
     "test": "node --test test/**/*.test.mjs"
   },
   "dependencies": {
