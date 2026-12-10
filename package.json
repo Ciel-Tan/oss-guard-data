@@ -1,0 +1,17 @@
+{
+  "name": "oss-guard-data",
+  "version": "1.0.0",
+  "description": "Public runtime data indices for oss-guard (AWS prices, base images)",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build:aws": "node scripts/build-aws-prices.mjs",
+    "test": "node --test test/**/*.test.mjs"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0"
+  }
+}

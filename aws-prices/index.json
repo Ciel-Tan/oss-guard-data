@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-10T05:24:15.805Z",
+  "regions": {
+    "us-east-1": {
+      "file": "us-east-1.json.gz",
+      "bytes": 21492
+    }
+  }
+}
