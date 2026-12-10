@@ -64,6 +64,25 @@ describe('awsCsv', () => {
     assert.throws(() => reduceRows('ec2', broken), /Missing required CSV columns.*Instance Type/);
   });
 
+  it('ignores non-AWS-Region and non-zero StartingRange rows', () => {
+    const rows = loadCsvRows('ec2-us-east-1-slice.csv');
+    const bucket = emptyRegion('us-east-1');
+    const withAz = {
+      ...rows[0],
+      'Location Type': 'AWS Availability Zone',
+      'StartingRange': '0',
+    };
+    const tiered = {
+      ...rows[1],
+      'Location Type': 'AWS Region',
+      StartingRange: '100',
+    };
+    reduceEc2Row(withAz, bucket);
+    reduceEc2Row(tiered, bucket);
+    assert.equal(bucket.ec2['t3.micro'], undefined);
+    assert.equal(bucket.ebs.gp3?.gbMonth, undefined);
+  });
+
   it('natGateway and eks placeholders when rows present', () => {
     const rows = loadCsvRows('ec2-us-east-1-slice.csv');
     const bucket = emptyRegion('us-east-1');

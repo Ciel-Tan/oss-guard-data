@@ -36,7 +36,7 @@
       "registry": "docker.io",
       "repository": "library/busybox",
       "tier": "os",
-      "eolProduct": "alpine",
+      "eolProduct": null,
       "tags": [{ "tag": "latest", "cycle": "latest", "variant": "" }]
     },
     {
@@ -85,7 +85,11 @@
       "repository": "library/redis",
       "tier": "runtime",
       "eolProduct": "redis",
-      "tags": [{ "tag": "7-alpine", "cycle": "7", "variant": "alpine" }]
+      "tags": [
+        { "tag": "7.4-alpine", "cycle": "7.4", "variant": "alpine" },
+        { "tag": "7.2-alpine", "cycle": "7.2", "variant": "alpine" },
+        { "tag": "7.0-alpine", "cycle": "7.0", "variant": "alpine" }
+      ]
     },
     {
       "registry": "docker.io",

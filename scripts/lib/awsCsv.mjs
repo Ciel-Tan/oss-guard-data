@@ -28,6 +28,19 @@ function price(row) {
   return Number.isFinite(v) ? v : null;
 }
 
+function isAwsRegionRow(row) {
+  return row['Location Type'] === 'AWS Region';
+}
+
+function isTierZero(row) {
+  const start = row['StartingRange'];
+  return start === '0' || start === 0;
+}
+
+function usageType(row) {
+  return row['usageType'] ?? '';
+}
+
 function normEngine(raw) {
   const e = (raw ?? '').toLowerCase();
   if (e.includes('aurora') && e.includes('postgres')) return 'aurora-postgresql';
@@ -50,7 +63,6 @@ export function emptyRegion(region) {
   return {
     schemaVersion: 1,
     region,
-    generatedAt: new Date().toISOString(),
     publicationDate: '',
     ec2: {},
     ebs: {},
@@ -68,6 +80,7 @@ export function emptyRegion(region) {
 }
 
 export function reduceEc2Row(row, bucket) {
+  if (!isAwsRegionRow(row) || !isTierZero(row)) return;
   const family = row['Product Family'];
   const term = row['TermType'];
   const unit = row['Unit'];
@@ -99,12 +112,12 @@ export function reduceEc2Row(row, bucket) {
     const p = price(row);
     if (p === null) return;
     if (!bucket.ebs[vol]) bucket.ebs[vol] = {};
-    const usage = row['usageType'] ?? '';
-    if (unit === 'GB-Mo' || usage.includes('EBS:VolumeUsage')) {
+    const usage = usageType(row);
+    if ((unit === 'GB-Mo' || unit === 'GB-month') && usage === `EBS:VolumeUsage.${vol}`) {
       bucket.ebs[vol].gbMonth = p;
-    } else if (unit === 'IOPS-Mo' || usage.includes('PIOPS')) {
+    } else if (unit === 'IOPS-Mo' && usage === `EBS:VolumeP-IOPS.${vol}`) {
       bucket.ebs[vol].iopsMonth = p;
-    } else if (usage.includes('Throughput')) {
+    } else if (unit === 'Mbps-Mo' && usage === 'EBS:VolumeP-Throughput.gp3' && vol === 'gp3') {
       bucket.ebs[vol].throughputMbpsMonth = p;
     }
     return;
@@ -125,7 +138,7 @@ export function reduceEc2Row(row, bucket) {
 }
 
 export function reduceRdsRow(row, bucket) {
-  if (row['TermType'] !== 'OnDemand') return;
+  if (row['TermType'] !== 'OnDemand' || !isAwsRegionRow(row) || !isTierZero(row)) return;
   const region = row['Region Code'];
   if (region && region !== bucket.region) return;
   const family = row['Product Family'];
@@ -145,8 +158,25 @@ export function reduceRdsRow(row, bucket) {
   }
 
   if (family === 'Database Storage') {
-    const st = (row['Storage Media'] ?? row['Volume Type'] ?? 'gp2').toLowerCase();
-    const storageType = st.includes('gp3') ? 'gp3' : st.includes('gp2') ? 'gp2' : st.includes('io1') ? 'io1' : st.includes('io2') ? 'io2' : 'standard';
+    const volType = (row['Volume Type'] ?? '').toLowerCase();
+    const media = (row['Storage Media'] ?? '').toLowerCase();
+    const storageType = volType.includes('gp3')
+      ? 'gp3'
+      : volType.includes('gp2')
+        ? 'gp2'
+        : volType.includes('io1')
+          ? 'io1'
+          : volType.includes('io2')
+            ? 'io2'
+            : media.includes('gp3')
+              ? 'gp3'
+              : media.includes('gp2')
+                ? 'gp2'
+                : media.includes('io1')
+                  ? 'io1'
+                  : media.includes('io2')
+                    ? 'io2'
+                    : 'standard';
     const p = price(row);
     if (p === null || row['Unit'] !== 'GB-Mo') return;
     const key = `${storageType}:${multi}`;
@@ -155,7 +185,7 @@ export function reduceRdsRow(row, bucket) {
 }
 
 export function reduceElastiCacheRow(row, bucket) {
-  if (row['TermType'] !== 'OnDemand' || row['Unit'] !== 'Hrs') return;
+  if (row['TermType'] !== 'OnDemand' || row['Unit'] !== 'Hrs' || !isAwsRegionRow(row) || !isTierZero(row)) return;
   if (row['Product Family'] !== 'Cache Instance') return;
   const region = row['Region Code'];
   if (region && region !== bucket.region) return;
@@ -167,14 +197,14 @@ export function reduceElastiCacheRow(row, bucket) {
 }
 
 export function reduceEksRow(row, bucket) {
-  if (row['TermType'] !== 'OnDemand' || row['Unit'] !== 'Hrs') return;
+  const unit = row['Unit'];
+  if (row['TermType'] !== 'OnDemand' || !['Hrs', 'Hours', 'hours'].includes(unit) || !isAwsRegionRow(row) || !isTierZero(row)) {
+    return;
+  }
   const region = row['Region Code'];
   if (region && region !== bucket.region) return;
-  const desc = (row['PriceDescription'] ?? '').toLowerCase();
-  if (!desc.includes('cluster') && row['productFamily'] !== 'Compute') return;
-  if (row['Product Family'] && !String(row['Product Family']).toLowerCase().includes('compute')) {
-    if (!desc.includes('amazon eks')) return;
-  }
+  const usage = usageType(row);
+  if (!usage.endsWith('AmazonEKS-Hours:perCluster')) return;
   const p = price(row);
   if (p === null) return;
   if (bucket.eksClusterHour === null || p < bucket.eksClusterHour) {
@@ -183,49 +213,57 @@ export function reduceEksRow(row, bucket) {
 }
 
 export function reduceElbRow(row, bucket) {
-  if (row['TermType'] !== 'OnDemand') return;
+  if (row['TermType'] !== 'OnDemand' || !isAwsRegionRow(row) || !isTierZero(row)) return;
   const region = row['Region Code'];
   if (region && region !== bucket.region) return;
   const family = row['Product Family'] ?? '';
   const p = price(row);
   if (p === null) return;
-  const desc = (row['PriceDescription'] ?? '').toLowerCase();
   const unit = row['Unit'];
-  if (family.includes('Load Balancer-Application') || desc.includes('application load balancer')) {
+  const usage = usageType(row);
+  if (family.includes('Load Balancer-Application')) {
     if (!bucket.alb) bucket.alb = { hour: null, lcuHour: null };
-    if (unit === 'Hrs' && desc.includes('loadbalancerusage')) bucket.alb.hour = p;
-    if (unit === 'Hrs' && desc.includes('lcuusage')) bucket.alb.lcuHour = p;
-    if (unit === 'Hrs' && bucket.alb.hour === null && !desc.includes('lcu')) bucket.alb.hour = p;
+    if (unit === 'Hrs' && usage.includes('LoadBalancerUsage')) bucket.alb.hour = p;
+    if (unit === 'Hrs' && usage.includes('LCUUsage')) bucket.alb.lcuHour = p;
     return;
   }
-  if (family.includes('Load Balancer-Network') || desc.includes('network load balancer')) {
+  if (family.includes('Load Balancer-Network')) {
     if (!bucket.nlb) bucket.nlb = { hour: null, lcuHour: null };
-    if (unit === 'Hrs' && desc.includes('loadbalancerusage')) bucket.nlb.hour = p;
-    if (unit === 'Hrs' && desc.includes('lcuusage')) bucket.nlb.lcuHour = p;
-    if (unit === 'Hrs' && bucket.nlb.hour === null && !desc.includes('lcu')) bucket.nlb.hour = p;
+    if (unit === 'Hrs' && usage.includes('LoadBalancerUsage')) bucket.nlb.hour = p;
+    if (unit === 'Hrs' && usage.includes('LCUUsage')) bucket.nlb.lcuHour = p;
   }
 }
 
 export function reduceDynamoRow(row, bucket) {
-  if (row['TermType'] !== 'OnDemand') return;
+  if (row['TermType'] !== 'OnDemand' || !isAwsRegionRow(row)) return;
   const region = row['Region Code'];
   if (region && region !== bucket.region) return;
-  const group = (row['Group'] ?? '').toLowerCase();
   const p = price(row);
   if (p === null) return;
   if (!bucket.dynamodb) bucket.dynamodb = { rcuHour: null, wcuHour: null };
-  if (group.includes('read') || (row['PriceDescription'] ?? '').toLowerCase().includes('read request')) {
-    bucket.dynamodb.rcuHour = p;
+  const usage = usageType(row);
+  if (row['Unit'] === 'ReadCapacityUnit-Hrs' && usage === 'ReadCapacityUnit-Hrs' && p > 0) {
+    const start = Number(row['StartingRange'] ?? 0);
+    if (start <= 0) return;
+    const curStart = bucket.dynamodb._rcuStart ?? Infinity;
+    if (start < curStart) {
+      bucket.dynamodb.rcuHour = p;
+      bucket.dynamodb._rcuStart = start;
+    }
   }
-  if (group.includes('write') || (row['PriceDescription'] ?? '').toLowerCase().includes('write request')) {
-    bucket.dynamodb.wcuHour = p;
+  if (row['Unit'] === 'WriteCapacityUnit-Hrs' && usage === 'WriteCapacityUnit-Hrs' && p > 0) {
+    const start = Number(row['StartingRange'] ?? 0);
+    if (start <= 0) return;
+    const curStart = bucket.dynamodb._wcuStart ?? Infinity;
+    if (start < curStart) {
+      bucket.dynamodb.wcuHour = p;
+      bucket.dynamodb._wcuStart = start;
+    }
   }
-  if (row['Unit'] === 'ReadCapacityUnit-Hrs') bucket.dynamodb.rcuHour = p;
-  if (row['Unit'] === 'WriteCapacityUnit-Hrs') bucket.dynamodb.wcuHour = p;
 }
 
 export function reduceLambdaRow(row, bucket) {
-  if (row['TermType'] !== 'OnDemand') return;
+  if (row['TermType'] !== 'OnDemand' || !isAwsRegionRow(row) || !isTierZero(row)) return;
   const region = row['Region Code'];
   if (region && region !== bucket.region) return;
   const p = price(row);
@@ -235,22 +273,29 @@ export function reduceLambdaRow(row, bucket) {
   if (desc.includes('request') && row['Unit'] === 'Requests') {
     bucket.lambda.requestPerMillion = p * 1_000_000;
   }
-  if (desc.includes('gb-second') || row['Unit'] === 'Lambda-GB-Second') {
+  const usage = usageType(row);
+  if (
+    row['Unit'] === 'Lambda-GB-Second' &&
+    usage === 'Lambda-GB-Second' &&
+    !usage.includes('ARM') &&
+    p > 0
+  ) {
     bucket.lambda.gbSecond = p;
   }
 }
 
 export function reduceS3Row(row, bucket) {
-  if (row['TermType'] !== 'OnDemand') return;
+  if (row['TermType'] !== 'OnDemand' || !isAwsRegionRow(row) || !isTierZero(row)) return;
   const region = row['Region Code'];
   if (region && region !== bucket.region) return;
   const p = price(row);
   if (p === null) return;
   if (!bucket.s3) bucket.s3 = { standardGbMonth: null, putPer1k: null, getPer1k: null };
+  const usage = usageType(row);
   const desc = (row['PriceDescription'] ?? '').toLowerCase();
   if (row['Unit'] === 'GB-Mo' && desc.includes('storage')) bucket.s3.standardGbMonth = p;
-  if (desc.includes('put') && row['Unit'] === 'Requests') bucket.s3.putPer1k = p * 1000;
-  if (desc.includes('get') && row['Unit'] === 'Requests') bucket.s3.getPer1k = p * 1000;
+  if (row['Unit'] === 'Requests' && usage.includes('Requests-Tier1')) bucket.s3.putPer1k = p * 1000;
+  if (row['Unit'] === 'Requests' && usage.includes('Requests-Tier2')) bucket.s3.getPer1k = p * 1000;
 }
 
 /**
@@ -311,8 +356,12 @@ export function applyOfferRow(offer, row, bucket) {
 }
 
 export function finalizeRegion(bucket) {
+  if (bucket.dynamodb) {
+    delete bucket.dynamodb._rcuStart;
+    delete bucket.dynamodb._wcuStart;
+  }
   if (!bucket.publicationDate) {
-    bucket.publicationDate = bucket.generatedAt;
+    bucket.publicationDate = new Date().toISOString();
   }
   if (bucket.natGateway && bucket.natGateway.hour === null) bucket.natGateway = null;
   if (bucket.alb && bucket.alb.hour === null) bucket.alb = null;

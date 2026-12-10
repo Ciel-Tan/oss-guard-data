@@ -86,7 +86,6 @@ async function streamOfferCsv(offerKey, url, bucket) {
 
 async function buildRegion(regionCode, outDir) {
   const bucket = emptyRegion(regionCode);
-  bucket.generatedAt = new Date().toISOString();
 
   for (const offer of OFFERS) {
     const index = await fetchJson(`${BASE}/offers/v1.0/aws/${offer.code}/current/region_index.json`);
