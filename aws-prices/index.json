@@ -1,10 +1,146 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T08:17:03.352Z",
+  "generatedAt": "2026-12-15T01:49:14.964Z",
   "regions": {
+    "il-central-1": {
+      "file": "il-central-1.json.gz",
+      "bytes": 6579
+    },
+    "eu-central-1": {
+      "file": "eu-central-1.json.gz",
+      "bytes": 18598
+    },
+    "us-west-2": {
+      "file": "us-west-2.json.gz",
+      "bytes": 21378
+    },
+    "eu-west-3": {
+      "file": "eu-west-3.json.gz",
+      "bytes": 11249
+    },
+    "us-west-1": {
+      "file": "us-west-1.json.gz",
+      "bytes": 12392
+    },
+    "us-east-2": {
+      "file": "us-east-2.json.gz",
+      "bytes": 19866
+    },
+    "eu-west-1": {
+      "file": "eu-west-1.json.gz",
+      "bytes": 19745
+    },
+    "ap-northeast-2": {
+      "file": "ap-northeast-2.json.gz",
+      "bytes": 12753
+    },
+    "ap-south-2": {
+      "file": "ap-south-2.json.gz",
+      "bytes": 8135
+    },
+    "eu-south-1": {
+      "file": "eu-south-1.json.gz",
+      "bytes": 8677
+    },
+    "ap-northeast-3": {
+      "file": "ap-northeast-3.json.gz",
+      "bytes": 8488
+    },
+    "mx-central-1": {
+      "file": "mx-central-1.json.gz",
+      "bytes": 6920
+    },
+    "ap-northeast-1": {
+      "file": "ap-northeast-1.json.gz",
+      "bytes": 19037
+    },
+    "ap-southeast-6": {
+      "file": "ap-southeast-6.json.gz",
+      "bytes": 6788
+    },
+    "ap-southeast-7": {
+      "file": "ap-southeast-7.json.gz",
+      "bytes": 6654
+    },
+    "eu-central-2": {
+      "file": "eu-central-2.json.gz",
+      "bytes": 7283
+    },
+    "eu-south-2": {
+      "file": "eu-south-2.json.gz",
+      "bytes": 11730
+    },
+    "af-south-1": {
+      "file": "af-south-1.json.gz",
+      "bytes": 7973
+    },
+    "ca-central-1": {
+      "file": "ca-central-1.json.gz",
+      "bytes": 13742
+    },
+    "ca-west-1": {
+      "file": "ca-west-1.json.gz",
+      "bytes": 6558
+    },
     "us-east-1": {
       "file": "us-east-1.json.gz",
       "bytes": 21447
+    },
+    "ap-south-1": {
+      "file": "ap-south-1.json.gz",
+      "bytes": 13137
+    },
+    "ap-southeast-3": {
+      "file": "ap-southeast-3.json.gz",
+      "bytes": 8715
+    },
+    "ap-southeast-1": {
+      "file": "ap-southeast-1.json.gz",
+      "bytes": 13815
+    },
+    "ap-east-1": {
+      "file": "ap-east-1.json.gz",
+      "bytes": 8206
+    },
+    "sa-east-1": {
+      "file": "sa-east-1.json.gz",
+      "bytes": 13045
+    },
+    "eu-north-1": {
+      "file": "eu-north-1.json.gz",
+      "bytes": 11308
+    },
+    "ap-southeast-5": {
+      "file": "ap-southeast-5.json.gz",
+      "bytes": 9782
+    },
+    "ap-southeast-4": {
+      "file": "ap-southeast-4.json.gz",
+      "bytes": 5933
+    },
+    "me-south-1": {
+      "file": "me-south-1.json.gz",
+      "bytes": 6099
+    },
+    "ap-east-2": {
+      "file": "ap-east-2.json.gz",
+      "bytes": 6681
+    },
+    "sa-west-1": {
+      "file": "sa-west-1.json.gz",
+      "bytes": 5872
+    },
+    "eu-west-2": {
+      "file": "eu-west-2.json.gz",
+      "bytes": 12963
+    },
+    "me-central-1": {
+      "file": "me-central-1.json.gz",
+      "bytes": 5687
+    },
+    "ap-southeast-2": {
+      "file": "ap-southeast-2.json.gz",
+      "bytes": 15745
     }
   }
 }
