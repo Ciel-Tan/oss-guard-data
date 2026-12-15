@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T18:34:15.162Z",
+  "generatedAt": "2026-12-15T01:53:44.705Z",
   "entries": [
     {
       "registry": "docker.io",
@@ -16,7 +16,7 @@
       "layerCount": 5,
       "created": "2025-08-06T19:34:36Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:a7ecaac5efda22510d8c903bdc6b19026543f1eac3317d47363680df22161bd8"
     },
     {
@@ -33,7 +33,7 @@
       "layerCount": 5,
       "created": "2025-08-06T19:34:36Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:56e44a486dc12270a471259239c0005ae492be2f078c4f54567c0e3159e23e4b"
     },
     {
@@ -50,7 +50,7 @@
       "layerCount": 5,
       "created": "2026-11-20T17:43:42.576388596Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:c788d7d9ddc1cf0cf38a1735e14792eb2ff4dc6886e9658771095b7e36a69523"
     },
     {
@@ -67,7 +67,7 @@
       "layerCount": 5,
       "created": "2026-11-20T17:43:20.463341309Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:506274bb45eb6054637f51bd818337a358a04d7b41223810feef596a2d8e6f24"
     },
     {
@@ -84,7 +84,7 @@
       "layerCount": 8,
       "created": "2025-04-16T14:50:31Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:62223d644fa234c3a1cc785ee14242ec47a77364226f1c811d2f669f96dc2ac8"
     },
     {
@@ -101,7 +101,7 @@
       "layerCount": 8,
       "created": "2025-04-16T14:50:31Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:63ffc0d1f14e4082b832c6a42e606e9a0384a526f16ddd720af7c1f018f2f7c4"
     },
     {
@@ -118,7 +118,7 @@
       "layerCount": 7,
       "created": "2026-11-09T20:09:32.419853068Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:e4ee3e03ce8f75471f40937a7c6b2b0e500390b6812fcdf5cb32c01295ded446"
     },
     {
@@ -135,7 +135,7 @@
       "layerCount": 7,
       "created": "2026-11-09T20:09:26.701357753Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:52d1ea8a654b10f06af3ecda4e9dbcd035c7868b5c49ee7975de917f81de13db"
     },
     {
@@ -186,7 +186,7 @@
       "layerCount": 1,
       "created": "2026-11-23T00:00:00Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:311f7a192fd9a92b165a86b32fa3aae9005b11849bfb1db2d4fd784559ee464f"
     },
     {
@@ -203,7 +203,7 @@
       "layerCount": 1,
       "created": "2026-11-23T00:00:00Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:2c7d65beae867ab7d97e2dac88cd42dc17224fe1bc8e763c350bc2ce34962a1f"
     },
     {
@@ -220,7 +220,7 @@
       "layerCount": 1,
       "created": "2026-08-24T00:00:00Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:70509c95d1857a3704c0a5d92ee2e0adac95f612a9386889d70760bfd7c1ebba"
     },
     {
@@ -237,7 +237,7 @@
       "layerCount": 1,
       "created": "2026-08-24T00:00:00Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:29e60bc6b8355ce47307cecadb843f25c9a1ee332ed8458039cc435262677bdc"
     },
     {
@@ -254,7 +254,7 @@
       "layerCount": 1,
       "created": "2026-11-17T09:18:27.522347875Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:b682e31336cc8e0a73ed91ab32b7a95e32591c5ff09994490a20accf9b3600f9"
     },
     {
@@ -271,7 +271,7 @@
       "layerCount": 1,
       "created": "2026-11-17T09:20:01.933261472Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:2926e8e6ef0b816e19849e33ccc728c72b921a428286e6595d52fa92c5716626"
     },
     {
@@ -288,7 +288,7 @@
       "layerCount": 1,
       "created": "2026-11-23T10:52:29.664632547Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486"
     },
     {
@@ -305,7 +305,7 @@
       "layerCount": 1,
       "created": "2026-11-23T10:53:48.523008475Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:0441d7a15b4d567b3e581c598cea45bd2f38cb2834c3b706550c8bebf075064f"
     },
     {
@@ -322,7 +322,7 @@
       "layerCount": 1,
       "created": "2026-04-16T23:53:26.803599608Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:c64c687cbea9300178b30c95835354e34c4e4febc4badfe27102879de0483b5e"
     },
     {
@@ -339,7 +339,7 @@
       "layerCount": 1,
       "created": "2026-04-16T23:53:24.896953537Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:45e09956dc667c5eff3583c9d94830261fb1ca0be10a0a7db36266edf5de9e1d"
     },
     {
@@ -356,7 +356,7 @@
       "layerCount": 1,
       "created": "2026-11-05T18:00:43.181675658Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:2d8a11041a92082ba21e364dec73559ce44f1de69b60fa68315f6d3774e59117"
     },
     {
@@ -373,7 +373,7 @@
       "layerCount": 1,
       "created": "2026-11-05T18:00:48.569798936Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:e77b401c86e6d0651b12ca45dea812bdf6ffca3b6e16662b7c116180e56ec9f7"
     },
     {
@@ -424,7 +424,7 @@
       "layerCount": 4,
       "created": "2026-12-09T17:25:20.722100487Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:ffa7e4953a77541cb9a9fc153ef4a55087b4d2c6af82fe8395b95beff5465f91"
     },
     {
@@ -441,7 +441,7 @@
       "layerCount": 4,
       "created": "2026-12-09T17:55:08.430576469Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:8b726aa24bfd0598cbb8a4eef9c84528202a3a0958fda4599093a32ee1631589"
     },
     {
@@ -458,7 +458,7 @@
       "layerCount": 5,
       "created": "2026-12-09T17:25:41.744995888Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:7d44e1134e45410e9d513b5b0ca605e0d5b2140eee40fcf77e85f3dded87e4ce"
     },
     {
@@ -475,7 +475,7 @@
       "layerCount": 5,
       "created": "2026-12-09T17:25:40.909196614Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:f4e1c2b3f87c1fb0b5f1799f6b59dab1a847c6ad300d9476b2ccf2b7ae3b4313"
     },
     {
@@ -492,7 +492,7 @@
       "layerCount": 4,
       "created": "2026-11-24T05:02:20.803590292Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:4a68d3169325c47e1bafbb86425220f03fbdff6f079a419e8d39407183288217"
     },
     {
@@ -509,7 +509,7 @@
       "layerCount": 4,
       "created": "2026-11-24T05:10:32.040302546Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:d85015f061f0c189e6cc615135bf107d344b9eedcfaaf9d13c45aca0377c6a35"
     },
     {
@@ -560,7 +560,7 @@
       "layerCount": 1,
       "created": "2026-11-05T18:01:05.474909592Z",
       "firstSeen": "2026-12-10T05:50:47.241Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:9db2934886712d877c932e07249c75a59e6ca27adfbccc05261987a17bef2d63"
     },
     {
@@ -577,7 +577,7 @@
       "layerCount": 1,
       "created": "2026-11-05T18:01:07.081961554Z",
       "firstSeen": "2026-12-10T05:50:47.241Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:e233f2058b0628266762f745a2c17e623b418e0090f47d223909d1f9a7d4367e"
     },
     {
@@ -594,7 +594,7 @@
       "layerCount": 1,
       "created": "2026-12-04T01:25:37.117036296Z",
       "firstSeen": "2026-12-10T05:50:47.241Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:9a02d613f3a6d99870f9a9dd74a8cd2fe7cd1e61ff8d0b44381464e26b8b8d0d"
     },
     {
@@ -611,7 +611,7 @@
       "layerCount": 1,
       "created": "2026-12-04T01:26:11.069992516Z",
       "firstSeen": "2026-12-10T05:50:47.241Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:ca854714302d4ae20c984954864dd1e314230ddbf2164d78300429d975f9c306"
     },
     {
@@ -628,7 +628,7 @@
       "layerCount": 4,
       "created": "2026-12-08T01:28:58.98355457Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:fbf2c61c22a913e496b04e7cba07834d2b927f92970b5d2b68fdb1f648773474"
     },
     {
@@ -645,7 +645,7 @@
       "layerCount": 4,
       "created": "2026-12-08T01:34:12.495825674Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:c26342aa191b679dec5a5487644bf0b706422596fe34947dfed43fe1ea861018"
     },
     {
@@ -662,7 +662,7 @@
       "layerCount": 7,
       "created": "2026-11-09T20:10:16.513843836Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:a2c8f9d7c49c74ebd2945e3798c71606545c5f0d90d03e9ec4a2bb8d4f56df36"
     },
     {
@@ -679,7 +679,7 @@
       "layerCount": 7,
       "created": "2026-11-09T20:09:47.553031455Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:c4e9dd6da9d37486815525bd1454175070ae0fc397fbc6772378facd17cc7a6b"
     },
     {
@@ -696,7 +696,7 @@
       "layerCount": 8,
       "created": "2024-05-22T23:17:59Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:0a34d7c44fe60c6ba273c0cddc26d1571a5ccd69280623a66b70393231a9eed9"
     },
     {
@@ -713,7 +713,7 @@
       "layerCount": 8,
       "created": "2024-05-22T23:17:59Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:4c609b1ccae44c2a0f7b3eca475af5d0f1f02f8fb7df3970ee4d7ab6a5590f56"
     },
     {
@@ -730,7 +730,7 @@
       "layerCount": 10,
       "created": "2026-12-08T01:21:57.948160943Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:5d522d0586817f1c679d9ae2c1952fc2989fefe65d48738982b48501c558f6ee"
     },
     {
@@ -747,8 +747,42 @@
       "layerCount": 10,
       "created": "2026-12-08T01:24:52.479617343Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-14T18:34:15.162Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:5b14fc9616acf889e2ed93fb21c5c74a2dbc905ee73950a5bae31a0f6c81f5ce"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/busybox",
+      "tag": "latest",
+      "cycle": "latest",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": null,
+      "platform": "linux/amd64",
+      "digest": "sha256:2d0d9169fc0a3269ef05f24de738404f8dea709fa115a63d6c24190d6a452082",
+      "topChainId": "sha256:4dd7911f7abf83cb83ef7d469bbd84ef71234e070bd8c93421282c3f82c098c2",
+      "layerCount": 1,
+      "created": "2026-05-13T02:21:49Z",
+      "firstSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "manifestDigest": "sha256:60b3536cdae28c42a469bc8291dbedbf721fee7507b4ddb0f6e1b8a79e88e339"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/busybox",
+      "tag": "latest",
+      "cycle": "latest",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": null,
+      "platform": "linux/arm64",
+      "digest": "sha256:2d0d9169fc0a3269ef05f24de738404f8dea709fa115a63d6c24190d6a452082",
+      "topChainId": "sha256:1b6ebca49226b8845b161595f4c5876f56d22e9a2408b4567ffb9fd948adf0ad",
+      "layerCount": 1,
+      "created": "2026-05-13T02:21:49Z",
+      "firstSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "manifestDigest": "sha256:5516c7597abcdb5e2e266dc8a8a7347621cd98a74be46e9006b9f3626f8cf83b"
     }
   ]
 }
