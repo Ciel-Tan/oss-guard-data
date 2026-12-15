@@ -10,6 +10,7 @@ import { dirname, join } from 'node:path';
 import {
   applyOfferRow,
   assertColumnsForOffer,
+  commercialRegions,
   emptyRegion,
   finalizeRegion,
 } from './lib/awsCsv.mjs';
@@ -35,13 +36,6 @@ function parseArgs(argv) {
     else if (argv[i] === '--out') outDir = argv[++i];
   }
   return { region, outDir };
-}
-
-function commercialRegions(regionIndex) {
-  return Object.values(regionIndex.regions ?? {}).filter((r) => {
-    const code = r.regionCode;
-    return code && !code.startsWith('us-gov-') && !code.startsWith('cn-') && !code.includes('-dfw-');
-  });
 }
 
 async function fetchJson(url) {

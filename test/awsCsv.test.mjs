@@ -6,6 +6,7 @@ import assert from 'node:assert/strict';
 import { parse } from 'csv-parse/sync';
 import {
   assertColumnsForOffer,
+  commercialRegions,
   ec2LinuxOnDemandMatch,
   reduceEc2Row,
   reduceRows,
@@ -88,5 +89,24 @@ describe('awsCsv', () => {
     const bucket = emptyRegion('us-east-1');
     for (const row of rows) reduceEc2Row(row, bucket);
     if (bucket.natGateway?.hour) assert.ok(bucket.natGateway.hour > 0);
+  });
+
+  it('commercialRegions keeps standard AWS regions and excludes Local/Wavelength/Gov/China zones', () => {
+    const index = {
+      regions: {
+        'us-east-1': { regionCode: 'us-east-1' },
+        'eu-north-1': { regionCode: 'eu-north-1' },
+        'ap-southeast-7': { regionCode: 'ap-southeast-7' },
+        'mx-central-1': { regionCode: 'mx-central-1' },
+        'eu-north-1-hel-1': { regionCode: 'eu-north-1-hel-1' },
+        'us-east-1-dfw-1': { regionCode: 'us-east-1-dfw-1' },
+        'us-east-1-wl1-nyc1': { regionCode: 'us-east-1-wl1-nyc1' },
+        'us-gov-west-1': { regionCode: 'us-gov-west-1' },
+        'cn-north-1': { regionCode: 'cn-north-1' },
+        'eusc-de-east-1': { regionCode: 'eusc-de-east-1' },
+      },
+    };
+    const codes = commercialRegions(index).map((r) => r.regionCode);
+    assert.deepEqual(codes, ['us-east-1', 'eu-north-1', 'ap-southeast-7', 'mx-central-1']);
   });
 });

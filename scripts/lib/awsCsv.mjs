@@ -16,6 +16,18 @@ const EC2_COMPUTE_REQUIRED = [
   'Instance Type',
 ];
 
+const STANDARD_REGION_RE = /^[a-z]{2}-[a-z]+-\d+$/;
+
+export function isStandardCommercialRegion(code) {
+  if (typeof code !== 'string') return false;
+  if (code.startsWith('us-gov-') || code.startsWith('cn-')) return false;
+  return STANDARD_REGION_RE.test(code);
+}
+
+export function commercialRegions(regionIndex) {
+  return Object.values(regionIndex?.regions ?? {}).filter((r) => isStandardCommercialRegion(r?.regionCode));
+}
+
 export function assertColumns(headerKeys, required, label) {
   const missing = required.filter((c) => !headerKeys.has(c));
   if (missing.length > 0) {
