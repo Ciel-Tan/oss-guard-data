@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:49:14.964Z",
+  "generatedAt": "2026-12-21T10:24:16.285Z",
   "regions": {
     "il-central-1": {
       "file": "il-central-1.json.gz",
-      "bytes": 6579
+      "bytes": 6632
     },
     "eu-central-1": {
       "file": "eu-central-1.json.gz",
-      "bytes": 18598
+      "bytes": 18599
     },
     "us-west-2": {
       "file": "us-west-2.json.gz",
-      "bytes": 21378
+      "bytes": 21379
     },
     "eu-west-3": {
       "file": "eu-west-3.json.gz",
-      "bytes": 11249
+      "bytes": 11261
     },
     "us-west-1": {
       "file": "us-west-1.json.gz",
-      "bytes": 12392
+      "bytes": 12393
     },
     "us-east-2": {
       "file": "us-east-2.json.gz",
@@ -32,7 +32,7 @@
     },
     "ap-northeast-2": {
       "file": "ap-northeast-2.json.gz",
-      "bytes": 12753
+      "bytes": 12804
     },
     "ap-south-2": {
       "file": "ap-south-2.json.gz",
@@ -40,7 +40,7 @@
     },
     "eu-south-1": {
       "file": "eu-south-1.json.gz",
-      "bytes": 8677
+      "bytes": 8693
     },
     "ap-northeast-3": {
       "file": "ap-northeast-3.json.gz",
@@ -52,7 +52,7 @@
     },
     "ap-northeast-1": {
       "file": "ap-northeast-1.json.gz",
-      "bytes": 19037
+      "bytes": 19093
     },
     "ap-southeast-6": {
       "file": "ap-southeast-6.json.gz",
@@ -60,23 +60,23 @@
     },
     "ap-southeast-7": {
       "file": "ap-southeast-7.json.gz",
-      "bytes": 6654
+      "bytes": 6667
     },
     "eu-central-2": {
       "file": "eu-central-2.json.gz",
-      "bytes": 7283
+      "bytes": 7298
     },
     "eu-south-2": {
       "file": "eu-south-2.json.gz",
-      "bytes": 11730
+      "bytes": 11731
     },
     "af-south-1": {
       "file": "af-south-1.json.gz",
-      "bytes": 7973
+      "bytes": 7988
     },
     "ca-central-1": {
       "file": "ca-central-1.json.gz",
-      "bytes": 13742
+      "bytes": 13796
     },
     "ca-west-1": {
       "file": "ca-west-1.json.gz",
@@ -88,7 +88,7 @@
     },
     "ap-south-1": {
       "file": "ap-south-1.json.gz",
-      "bytes": 13137
+      "bytes": 13418
     },
     "ap-southeast-3": {
       "file": "ap-southeast-3.json.gz",
@@ -108,15 +108,15 @@
     },
     "eu-north-1": {
       "file": "eu-north-1.json.gz",
-      "bytes": 11308
+      "bytes": 11371
     },
     "ap-southeast-5": {
       "file": "ap-southeast-5.json.gz",
-      "bytes": 9782
+      "bytes": 9783
     },
     "ap-southeast-4": {
       "file": "ap-southeast-4.json.gz",
-      "bytes": 5933
+      "bytes": 5934
     },
     "me-south-1": {
       "file": "me-south-1.json.gz",
@@ -132,7 +132,7 @@
     },
     "eu-west-2": {
       "file": "eu-west-2.json.gz",
-      "bytes": 12963
+      "bytes": 13031
     },
     "me-central-1": {
       "file": "me-central-1.json.gz",
