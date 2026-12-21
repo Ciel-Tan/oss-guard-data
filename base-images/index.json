@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T01:53:44.705Z",
+  "generatedAt": "2026-12-21T10:06:22.801Z",
   "entries": [
     {
       "registry": "docker.io",
@@ -16,7 +16,7 @@
       "layerCount": 5,
       "created": "2025-08-06T19:34:36Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:a7ecaac5efda22510d8c903bdc6b19026543f1eac3317d47363680df22161bd8"
     },
     {
@@ -33,7 +33,7 @@
       "layerCount": 5,
       "created": "2025-08-06T19:34:36Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:56e44a486dc12270a471259239c0005ae492be2f078c4f54567c0e3159e23e4b"
     },
     {
@@ -50,7 +50,7 @@
       "layerCount": 5,
       "created": "2026-11-20T17:43:42.576388596Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:c788d7d9ddc1cf0cf38a1735e14792eb2ff4dc6886e9658771095b7e36a69523"
     },
     {
@@ -67,7 +67,7 @@
       "layerCount": 5,
       "created": "2026-11-20T17:43:20.463341309Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:506274bb45eb6054637f51bd818337a358a04d7b41223810feef596a2d8e6f24"
     },
     {
@@ -84,7 +84,7 @@
       "layerCount": 8,
       "created": "2025-04-16T14:50:31Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:62223d644fa234c3a1cc785ee14242ec47a77364226f1c811d2f669f96dc2ac8"
     },
     {
@@ -101,7 +101,7 @@
       "layerCount": 8,
       "created": "2025-04-16T14:50:31Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:63ffc0d1f14e4082b832c6a42e606e9a0384a526f16ddd720af7c1f018f2f7c4"
     },
     {
@@ -118,7 +118,7 @@
       "layerCount": 7,
       "created": "2026-11-09T20:09:32.419853068Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:e4ee3e03ce8f75471f40937a7c6b2b0e500390b6812fcdf5cb32c01295ded446"
     },
     {
@@ -135,7 +135,7 @@
       "layerCount": 7,
       "created": "2026-11-09T20:09:26.701357753Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:52d1ea8a654b10f06af3ecda4e9dbcd035c7868b5c49ee7975de917f81de13db"
     },
     {
@@ -220,7 +220,7 @@
       "layerCount": 1,
       "created": "2026-08-24T00:00:00Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:70509c95d1857a3704c0a5d92ee2e0adac95f612a9386889d70760bfd7c1ebba"
     },
     {
@@ -237,7 +237,7 @@
       "layerCount": 1,
       "created": "2026-08-24T00:00:00Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:29e60bc6b8355ce47307cecadb843f25c9a1ee332ed8458039cc435262677bdc"
     },
     {
@@ -322,7 +322,7 @@
       "layerCount": 1,
       "created": "2026-04-16T23:53:26.803599608Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:c64c687cbea9300178b30c95835354e34c4e4febc4badfe27102879de0483b5e"
     },
     {
@@ -339,7 +339,7 @@
       "layerCount": 1,
       "created": "2026-04-16T23:53:24.896953537Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:45e09956dc667c5eff3583c9d94830261fb1ca0be10a0a7db36266edf5de9e1d"
     },
     {
@@ -356,7 +356,7 @@
       "layerCount": 1,
       "created": "2026-11-05T18:00:43.181675658Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:2d8a11041a92082ba21e364dec73559ce44f1de69b60fa68315f6d3774e59117"
     },
     {
@@ -373,7 +373,7 @@
       "layerCount": 1,
       "created": "2026-11-05T18:00:48.569798936Z",
       "firstSeen": "2026-12-10T05:35:59.753Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:e77b401c86e6d0651b12ca45dea812bdf6ffca3b6e16662b7c116180e56ec9f7"
     },
     {
@@ -560,7 +560,7 @@
       "layerCount": 1,
       "created": "2026-11-05T18:01:05.474909592Z",
       "firstSeen": "2026-12-10T05:50:47.241Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:9db2934886712d877c932e07249c75a59e6ca27adfbccc05261987a17bef2d63"
     },
     {
@@ -577,7 +577,7 @@
       "layerCount": 1,
       "created": "2026-11-05T18:01:07.081961554Z",
       "firstSeen": "2026-12-10T05:50:47.241Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:e233f2058b0628266762f745a2c17e623b418e0090f47d223909d1f9a7d4367e"
     },
     {
@@ -662,7 +662,7 @@
       "layerCount": 7,
       "created": "2026-11-09T20:10:16.513843836Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:a2c8f9d7c49c74ebd2945e3798c71606545c5f0d90d03e9ec4a2bb8d4f56df36"
     },
     {
@@ -679,7 +679,7 @@
       "layerCount": 7,
       "created": "2026-11-09T20:09:47.553031455Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:c4e9dd6da9d37486815525bd1454175070ae0fc397fbc6772378facd17cc7a6b"
     },
     {
@@ -696,7 +696,7 @@
       "layerCount": 8,
       "created": "2024-05-22T23:17:59Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:0a34d7c44fe60c6ba273c0cddc26d1571a5ccd69280623a66b70393231a9eed9"
     },
     {
@@ -713,7 +713,7 @@
       "layerCount": 8,
       "created": "2024-05-22T23:17:59Z",
       "firstSeen": "2026-12-14T18:34:15.162Z",
-      "lastSeen": "2026-12-15T01:53:44.705Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
       "manifestDigest": "sha256:4c609b1ccae44c2a0f7b3eca475af5d0f1f02f8fb7df3970ee4d7ab6a5590f56"
     },
     {
@@ -783,6 +783,346 @@
       "firstSeen": "2026-12-15T01:53:44.705Z",
       "lastSeen": "2026-12-15T01:53:44.705Z",
       "manifestDigest": "sha256:5516c7597abcdb5e2e266dc8a8a7347621cd98a74be46e9006b9f3626f8cf83b"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/python",
+      "tag": "3.12-alpine",
+      "cycle": "3.12",
+      "variant": "alpine",
+      "tier": "runtime",
+      "eolProduct": "python",
+      "platform": "linux/amd64",
+      "digest": "sha256:3ed2b2d6f92e4b4fce1ae0ea0e6759f05799626387ec288962e947565ab7d3dc",
+      "topChainId": "sha256:a81c1f73fb0dbedcaa16450e8ba72f3e157c62138a05d18c88b898990bfb346b",
+      "layerCount": 4,
+      "created": "2026-12-16T02:52:46.206191461Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:8c37df459620ab644e3142a181e01740087b8ad1b0fe52b82529949098fb8e10"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/python",
+      "tag": "3.12-alpine",
+      "cycle": "3.12",
+      "variant": "alpine",
+      "tier": "runtime",
+      "eolProduct": "python",
+      "platform": "linux/arm64",
+      "digest": "sha256:3ed2b2d6f92e4b4fce1ae0ea0e6759f05799626387ec288962e947565ab7d3dc",
+      "topChainId": "sha256:befa18a25e65ab33542047d876c75f7bf9e0e0745f5ece3b47e2f71a21e24a33",
+      "layerCount": 4,
+      "created": "2026-12-16T03:02:57.958863939Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:62dfff558065d2b648ff3cf8e22c3222b92f21d68006d2f3b6e3201260407f14"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/postgres",
+      "tag": "16-alpine",
+      "cycle": "16",
+      "variant": "alpine",
+      "tier": "runtime",
+      "eolProduct": "postgresql",
+      "platform": "linux/amd64",
+      "digest": "sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93",
+      "topChainId": "sha256:040d95fe8bcb5415ffa05bfb4350b0b17076f1678fcdd30ac183be8c7afc901d",
+      "layerCount": 10,
+      "created": "2026-12-16T02:25:08.689666272Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:a21b89cba8b1d2fde2c32d6bf5b50d540ab370ac05e93dfc63ad36a8893341ae"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/postgres",
+      "tag": "16-alpine",
+      "cycle": "16",
+      "variant": "alpine",
+      "tier": "runtime",
+      "eolProduct": "postgresql",
+      "platform": "linux/arm64",
+      "digest": "sha256:e7642ac3e515e24afb33f63eb6a21f3326e4c0ae6110129f5ef206ee48502c93",
+      "topChainId": "sha256:8d3c1b5b86268c9253569ec4168f7a7d4bb8a0a23e276fb384d6e62129797fa4",
+      "layerCount": 10,
+      "created": "2026-12-16T02:25:10.144737275Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:0c39272ad29a6727398a3544a91ccdcc54752fd9224c56c9554638a8c02b8fac"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/debian",
+      "tag": "12-slim",
+      "cycle": "12",
+      "variant": "slim",
+      "tier": "os",
+      "eolProduct": "debian",
+      "platform": "linux/amd64",
+      "digest": "sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c",
+      "topChainId": "sha256:ec942b7e34ffedd8bc90eaa194d0b91defc1448e9ba4e797e025c7fcb0bbc7c2",
+      "layerCount": 1,
+      "created": "2026-12-18T00:00:00Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:89752e4ca018819124905ecbc6990f385c0e2aab3b7cf7ccb104d7ad3fc5ab5b"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/debian",
+      "tag": "12-slim",
+      "cycle": "12",
+      "variant": "slim",
+      "tier": "os",
+      "eolProduct": "debian",
+      "platform": "linux/arm64",
+      "digest": "sha256:8fc23199a66929a35c183c2592c022cd5a99f07fd512fc0e1b9cee4b7329fe2c",
+      "topChainId": "sha256:e190899ff2103984cdf33e14b1584bff1cd30442db39125a0dd16780cd59f0bf",
+      "layerCount": 1,
+      "created": "2026-12-18T00:00:00Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:898b9f95fe67a02cfcc6bf94ad4876c4294e434edc9052e858cb430c2af40ec5"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/ubuntu",
+      "tag": "22.04",
+      "cycle": "22.04",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": "ubuntu",
+      "platform": "linux/amd64",
+      "digest": "sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f",
+      "topChainId": "sha256:ca472aeda8330d3fdfe3dbe0fa070f826118b2973f0c4b5c0ff5330adc5dcca1",
+      "layerCount": 1,
+      "created": "2026-12-14T20:14:13.453150673Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:9040fa528ca1bf83869d9572c53fa2047335e980ac5606774b369d3363d97591"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/ubuntu",
+      "tag": "22.04",
+      "cycle": "22.04",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": "ubuntu",
+      "platform": "linux/arm64",
+      "digest": "sha256:f8094bc50f643efc04935a4bc01e4050c7e117cfaefc6653c8215aa876f7762f",
+      "topChainId": "sha256:a087c0179e19bb223d4bda556c1982180439a442c9f1fd19a4d4a7bc6d254c3b",
+      "layerCount": 1,
+      "created": "2026-12-14T20:15:59.393178085Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:477286735e8d748f06cd3ed2891148bf5cdd1cd1651f1ec6931b79b5d308c056"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/ubuntu",
+      "tag": "24.04",
+      "cycle": "24.04",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": "ubuntu",
+      "platform": "linux/amd64",
+      "digest": "sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09",
+      "topChainId": "sha256:855889d32447ce372fa8c98ee62f260af318983a1580b4470812cfb1e5a75124",
+      "layerCount": 1,
+      "created": "2026-12-14T21:28:37.364119692Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:2cdbdced2e493da98397988c0b9d4da21e8d4e4294a9bda51ee17d2df95e246a"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/ubuntu",
+      "tag": "24.04",
+      "cycle": "24.04",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": "ubuntu",
+      "platform": "linux/arm64",
+      "digest": "sha256:541f4bc68ba6724c7bbf055e3f8e9fd1be134f690a5521a22e7904249ed82f09",
+      "topChainId": "sha256:93bb92b1d7d14f0b2945b4a1bc21a15e87da69aef1297b9f5bc3de72e72e8791",
+      "layerCount": 1,
+      "created": "2026-12-14T21:29:02.436424369Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:90aa95dc2dc1c90f4757324b71c82f19bcafc69e46b22ac44fa3aeef7541a563"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/alpine",
+      "tag": "latest",
+      "cycle": "latest",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": "alpine",
+      "platform": "linux/amd64",
+      "digest": "sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+      "topChainId": "sha256:192ef72f2d77ba1ab2ecf129e48326122398b53a3b67f8b5301e97c807a02eb3",
+      "layerCount": 1,
+      "created": "2026-12-16T01:13:48.182679512Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:4982316723c1242097cdb63f1362899011d8f95168da8a619a774453b7d9e1c1"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/alpine",
+      "tag": "latest",
+      "cycle": "latest",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": "alpine",
+      "platform": "linux/arm64",
+      "digest": "sha256:deacde40308b959536d03736c06b3d40e090189155a25fe244ec5c606cf9dc2e",
+      "topChainId": "sha256:9a47fce9f53680ba207d0536d94f1ed4c16d65db13dc6cea7af8daed9fd072b0",
+      "layerCount": 1,
+      "created": "2026-12-16T01:13:42.109286223Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:b5ac4df5e99669dffdfe70f57cf3002dc86c84de66424814811c8c035428ed4a"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/busybox",
+      "tag": "latest",
+      "cycle": "latest",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": null,
+      "platform": "linux/amd64",
+      "digest": "sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5",
+      "topChainId": "sha256:4dd7911f7abf83cb83ef7d469bbd84ef71234e070bd8c93421282c3f82c098c2",
+      "layerCount": 1,
+      "created": "2026-05-13T02:21:49Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:60b3536cdae28c42a469bc8291dbedbf721fee7507b4ddb0f6e1b8a79e88e339"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/busybox",
+      "tag": "latest",
+      "cycle": "latest",
+      "variant": "",
+      "tier": "os",
+      "eolProduct": null,
+      "platform": "linux/arm64",
+      "digest": "sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5",
+      "topChainId": "sha256:1b6ebca49226b8845b161595f4c5876f56d22e9a2408b4567ffb9fd948adf0ad",
+      "layerCount": 1,
+      "created": "2026-05-13T02:21:49Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:5516c7597abcdb5e2e266dc8a8a7347621cd98a74be46e9006b9f3626f8cf83b"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/node",
+      "tag": "22-alpine",
+      "cycle": "22",
+      "variant": "alpine",
+      "tier": "runtime",
+      "eolProduct": "nodejs",
+      "platform": "linux/amd64",
+      "digest": "sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400",
+      "topChainId": "sha256:7661fc063d05938ffe725639731bee9786d155fcaba3051b584327ef1aca1728",
+      "layerCount": 4,
+      "created": "2026-12-16T02:46:32.93506513Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:b68355f52e69a1401b0dfa53f8655f4fe906cf92729e6a5a4b25966de109c975"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/node",
+      "tag": "22-alpine",
+      "cycle": "22",
+      "variant": "alpine",
+      "tier": "runtime",
+      "eolProduct": "nodejs",
+      "platform": "linux/arm64",
+      "digest": "sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400",
+      "topChainId": "sha256:829956238534a6435b52b859829c8c096a7a1275ad343a29145c3e5491d712c2",
+      "layerCount": 4,
+      "created": "2026-12-16T03:17:58.128090088Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:f07ae5cb45e7dbdbeca2aaf75785dc05ca94df420a3ad73d62801574e673e962"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/node",
+      "tag": "22-bookworm-slim",
+      "cycle": "22",
+      "variant": "bookworm-slim",
+      "tier": "runtime",
+      "eolProduct": "nodejs",
+      "platform": "linux/amd64",
+      "digest": "sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e",
+      "topChainId": "sha256:81c5340422473736d626ad806b28a8c60ca62c67fd4d642e8f6b25e3d45270b5",
+      "layerCount": 5,
+      "created": "2026-12-19T02:45:41.565938886Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:3f85f6ebae3420802287ac84c5d8f12390b5b594d1348c23940151ea59a2e3e6"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/node",
+      "tag": "22-bookworm-slim",
+      "cycle": "22",
+      "variant": "bookworm-slim",
+      "tier": "runtime",
+      "eolProduct": "nodejs",
+      "platform": "linux/arm64",
+      "digest": "sha256:c88745c2d38bc82ba20d2bdfdb18423b1d2b8968dbcfc6dbae140044ed14b31e",
+      "topChainId": "sha256:19e33c37d93d74792b8dca1a83640349efd9b1c00c2424a3b5bc3038fe8656cf",
+      "layerCount": 5,
+      "created": "2026-12-19T02:49:44.684216412Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:7711aab0bb9feb387d3485569ee37afd3be7f3570d4d861566dded8a5a75b574"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/python",
+      "tag": "3.12-slim",
+      "cycle": "3.12",
+      "variant": "slim",
+      "tier": "runtime",
+      "eolProduct": "python",
+      "platform": "linux/amd64",
+      "digest": "sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14",
+      "topChainId": "sha256:502c0cf4f79a97d46d2cdca81d7828a72350faee0c04cad2ba74b6e7a33b16e7",
+      "layerCount": 4,
+      "created": "2026-12-19T03:04:49.769696706Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:c0f2c86bffc717a7b42cb53ff6022ff5f51f25f355ef496fca4b06b316e78fcd"
+    },
+    {
+      "registry": "docker.io",
+      "repository": "library/python",
+      "tag": "3.12-slim",
+      "cycle": "3.12",
+      "variant": "slim",
+      "tier": "runtime",
+      "eolProduct": "python",
+      "platform": "linux/arm64",
+      "digest": "sha256:d348349087e79cfc52b4a3eda389c62ff9cee8f71f01cafb9e0f4e3e7eb70c14",
+      "topChainId": "sha256:60cf813f3d503e253d6c0a126d33feed383376204f2ab07318f2b370183df685",
+      "layerCount": 4,
+      "created": "2026-12-19T03:13:33.088141989Z",
+      "firstSeen": "2026-12-21T10:06:22.801Z",
+      "lastSeen": "2026-12-21T10:06:22.801Z",
+      "manifestDigest": "sha256:94f81d83e0b4004eac3b36d9895112740bd9d5524a2981fe6fb7b3e4324f7170"
     }
   ]
 }
