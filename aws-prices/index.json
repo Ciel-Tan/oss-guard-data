@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T10:24:16.285Z",
+  "generatedAt": "2026-12-28T11:07:36.504Z",
   "regions": {
     "il-central-1": {
       "file": "il-central-1.json.gz",
-      "bytes": 6632
+      "bytes": 6792
     },
     "eu-central-1": {
       "file": "eu-central-1.json.gz",
-      "bytes": 18599
+      "bytes": 18598
     },
     "us-west-2": {
       "file": "us-west-2.json.gz",
@@ -16,11 +16,11 @@
     },
     "eu-west-3": {
       "file": "eu-west-3.json.gz",
-      "bytes": 11261
+      "bytes": 11447
     },
     "us-west-1": {
       "file": "us-west-1.json.gz",
-      "bytes": 12393
+      "bytes": 12494
     },
     "us-east-2": {
       "file": "us-east-2.json.gz",
@@ -28,7 +28,7 @@
     },
     "eu-west-1": {
       "file": "eu-west-1.json.gz",
-      "bytes": 19745
+      "bytes": 19811
     },
     "ap-northeast-2": {
       "file": "ap-northeast-2.json.gz",
@@ -44,7 +44,7 @@
     },
     "ap-northeast-3": {
       "file": "ap-northeast-3.json.gz",
-      "bytes": 8488
+      "bytes": 8540
     },
     "mx-central-1": {
       "file": "mx-central-1.json.gz",
@@ -84,11 +84,11 @@
     },
     "us-east-1": {
       "file": "us-east-1.json.gz",
-      "bytes": 21447
+      "bytes": 21448
     },
     "ap-south-1": {
       "file": "ap-south-1.json.gz",
-      "bytes": 13418
+      "bytes": 13467
     },
     "ap-southeast-3": {
       "file": "ap-southeast-3.json.gz",
@@ -108,15 +108,15 @@
     },
     "eu-north-1": {
       "file": "eu-north-1.json.gz",
-      "bytes": 11371
+      "bytes": 11664
     },
     "ap-southeast-5": {
       "file": "ap-southeast-5.json.gz",
-      "bytes": 9783
+      "bytes": 9782
     },
     "ap-southeast-4": {
       "file": "ap-southeast-4.json.gz",
-      "bytes": 5934
+      "bytes": 5933
     },
     "me-south-1": {
       "file": "me-south-1.json.gz",
@@ -132,11 +132,11 @@
     },
     "eu-west-2": {
       "file": "eu-west-2.json.gz",
-      "bytes": 13031
+      "bytes": 13238
     },
     "me-central-1": {
       "file": "me-central-1.json.gz",
-      "bytes": 5687
+      "bytes": 5759
     },
     "ap-southeast-2": {
       "file": "ap-southeast-2.json.gz",
